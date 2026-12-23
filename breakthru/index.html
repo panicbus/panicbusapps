@@ -3,11 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Breakthru: Drop Your Thoughts. See What Breaks Thru.</title>
-<meta name="description" content="An AI journal built on Getting Things Done. Write what is on your mind in one go. Breakthru sorts it into the parts of your life, says what each thought means, and helps you pick the next real step.">
-<meta property="og:title" content="Breakthru: Drop your thoughts. See what breaks thru.">
-<meta property="og:description" content="An AI journal that turns what is on your mind into what is next.">
-<meta property="og:image" content="https://panicbusapps.com/assets/breakthru-card.png">
+<title>Breakthru: Just start writing.</title>
+<meta name="description" content="Breakthru sorts what you write into separate thoughts, tells you what each one means, and turns them into to dos.">
+<meta property="og:title" content="Breakthru: Just start writing.">
+<meta property="og:description" content="Breakthru sorts what you write into separate thoughts, tells you what each one means, and turns them into to dos.">
+<meta property="og:image" content="https://www.mybreakthru.app/share-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Breakthru: Just start writing.">
+<meta name="twitter:description" content="Breakthru sorts what you write into separate thoughts, tells you what each one means, and turns them into to dos.">
+<meta name="twitter:image" content="https://www.mybreakthru.app/share-1200x630.png">
 <link rel="icon" href="favicon-32.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
@@ -86,6 +92,7 @@ nav .inner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: ce
 .step-label-row { display: flex; align-items: center; justify-content: center; gap: 9px; margin-bottom: 18px; }
 .step-num { width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; font-family: 'Lato', sans-serif; font-weight: 700; font-size: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .step-label { font-family: 'Lato', sans-serif; font-weight: 700; font-size: 16px; }
+.steps-close { margin-top: 48px; text-align: center; font-family: 'Lato', sans-serif; font-size: 20px; font-weight: 700; color: var(--accent); }
 .step-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; max-width: 230px; margin: 0 auto; }
 
 .features { padding: 60px 0; }
@@ -237,8 +244,8 @@ img { height: auto; }
 <section class="hero">
 <div class="container">
   <div class="hero-badge">Journaling, reimagined</div>
-  <h1>Drop your thoughts.<br><em>See what breaks thru.</em></h1>
-  <p class="hero-sub">Write everything on your mind in one go. Breakthru sorts it into the parts of your life, tells you what each thought means, and helps you pick the next real step.</p>
+  <h1>Just start writing.</h1>
+  <p class="hero-sub">Breakthru sorts what you write into separate thoughts, tells you what each one means, and turns them into to dos.</p>
   <div class="hero-ctas">
     <a href="https://www.mybreakthru.app" class="hero-cta">Try Breakthru <span class="cta-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
     <a href="#how-it-works" class="hero-cta-secondary">See how it works</a>
@@ -258,29 +265,30 @@ img { height: auto; }
 <section class="steps band-soft" id="how-it-works">
 <div class="container">
   <div class="section-eyebrow">How it works</div>
-  <h2 class="section-h">Drop it, understand it, make it real</h2>
+  <h2 class="section-h">Write it, understand it, do it</h2>
   <p class="section-sub">No folders, no tags, no filing. You write. Breakthru does the organizing.</p>
   <div class="step-grid" data-anim="rise">
 
     <div class="step-item">
-      <div class="step-label-row"><span class="step-num">1</span><span class="step-label">Drop it</span></div>
-      <div class="phone-frame"><img src="breakthru-write-phone.webp" alt="The Write page on a phone: a blank page and a box for each day of the month" width="780" height="1688" loading="lazy"></div>
-      <p class="step-desc">A blank page. Type or dictate whatever is in your head, in any order. That is a thought drop.</p>
+      <div class="step-label-row"><span class="step-num">1</span><span class="step-label">Write</span></div>
+      <div class="phone-frame"><img src="breakthru-write-phone.webp" alt="The Write screen on a phone: room to write and a box for each day of the month" width="780" height="1688" loading="lazy"></div>
+      <p class="step-desc">Untangles what you write into single ideas</p>
     </div>
 
     <div class="step-item">
-      <div class="step-label-row"><span class="step-num">2</span><span class="step-label">Understood</span></div>
+      <div class="step-label-row"><span class="step-num">2</span><span class="step-label">Understand</span></div>
       <div class="phone-frame"><img src="breakthru-drop-phone.webp" alt="A thought drop after organizing, with the person's words in italics and What it means below" width="780" height="1688" loading="lazy"></div>
-      <p class="step-desc">Each thought becomes a droplet in one of your channels, with a plain read on what it means.</p>
+      <p class="step-desc">Tells you what they mean and how they connect</p>
     </div>
 
     <div class="step-item">
-      <div class="step-label-row"><span class="step-num">3</span><span class="step-label">Make it real</span></div>
+      <div class="step-label-row"><span class="step-num">3</span><span class="step-label">Do</span></div>
       <div class="phone-frame"><img src="breakthru-todo-phone.webp" alt="The To do list on a phone, each item tagged with its channel and a date" width="780" height="1688" loading="lazy"></div>
-      <p class="step-desc">Every droplet offers one next step. Nothing goes on your To do list until you tap Add.</p>
+      <p class="step-desc">Turns them into a to do list</p>
     </div>
 
   </div>
+  <p class="steps-close">Get unstuck, see what breaks thru</p>
 </div>
 </section>
 
@@ -306,6 +314,7 @@ img { height: auto; }
       <ul>
         <li>What it means: a short, honest read on each thought.</li>
         <li>Talk about this: a chat about one droplet, in place.</li>
+        <li>Each workspace has its own AI role, like Trusted friend, Mentor, Business partner or Skeptic. A journal can talk like a friend and a side project like a partner.</li>
         <li>Harsh self-talk and worry loops are set aside, not thrown away.</li>
         <li>It remembers. A new thought can connect to one from weeks ago.</li>
       </ul>
@@ -323,7 +332,7 @@ img { height: auto; }
   <div class="split-inner">
     <div class="split-text">
       <div class="split-eyebrow">The Board</div>
-      <h3>Your whole life on one calm page</h3>
+      <h3>Everything you write, on one board</h3>
       <p>Every channel is a row: Work, Health, Money, Relationships, or whatever you name them. Each bar carries a mosaic of the days you wrote about it, so you can see where your attention has been going.</p>
       <p>The front burner sits on top: up to three things that matter most right now, each with a reason and a next step.</p>
     </div>
@@ -340,8 +349,8 @@ img { height: auto; }
   <div class="split-inner flip">
     <div class="split-text">
       <div class="split-eyebrow">To do</div>
-      <h3>A to do list you chose, one tap at a time</h3>
-      <p>Breakthru suggests one step for a droplet. You decide whether it is worth doing. Add a date, tick it off, or open it to see the thought it came from.</p>
+      <h3>Thoughts in, to dos out</h3>
+      <p>Every thought with something to move gets one clear next step. Add it with a tap, give it a date, tick it off, or open it to see the thought it came from.</p>
       <ul>
         <li>Send any item to Todoist.</li>
         <li>Due dates sync to their own Google Calendar.</li>
