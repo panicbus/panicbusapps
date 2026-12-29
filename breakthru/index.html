@@ -178,7 +178,12 @@ img { height: auto; }
 .hero-cta, .nav-cta, .cta-btn { background: var(--accent); }
 .video-wrap { padding: 30px 0 68px; }
 .video-frame { max-width: 900px; margin: 0 auto; border-radius: 16px; overflow: hidden; border: 1px solid var(--img-border); box-shadow: 0 30px 70px -24px rgba(23,50,82,0.35); background: #173252; aspect-ratio: 16 / 9; }
-.video-frame iframe { width: 100%; height: 100%; display: block; border: 0; }
+.video-frame video { width: 100%; height: 100%; display: block; }
+.roles-video { width: 100%; height: auto; max-width: 520px; margin: 0 auto; display: block; border-radius: 16px; box-shadow: 0 14px 40px -18px rgba(23,50,82,0.45); }
+.wide .shot-frame.viewpoint-shot { max-width: none; }
+.map-note { max-width: 560px; margin: 28px auto 0; text-align: center; font-size: 14px; color: var(--text-dim); }
+.map-card { display: block; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 70px -24px rgba(23,50,82,0.35); }
+.map-card img { width: 100%; height: auto; display: block; }
 .shot-frame { border-radius: 14px; overflow: hidden; border: 1px solid var(--img-border); box-shadow: 0 14px 40px -18px rgba(23,50,82,0.30); background: #fff; }
 .shot-frame img { width: 100%; height: auto; display: block; }
 .shot-frame .frame-bar { padding: 9px 14px; }
@@ -257,7 +262,7 @@ img { height: auto; }
 <div class="video-wrap">
 <div class="container">
   <div class="video-frame">
-    <iframe src="https://www.youtube-nocookie.com/embed/UrjWuYK6R48?rel=0" title="Breakthru demo video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <video controls playsinline preload="none" poster="breakthru-demo-poster.webp" width="1920" height="1080" aria-label="Breakthru demo, 92 seconds"><source src="breakthru-demo.mp4" type="video/mp4"></video>
   </div>
 </div>
 </div>
@@ -314,7 +319,6 @@ img { height: auto; }
       <ul>
         <li>What it means: a short, honest read on each thought.</li>
         <li>Talk about this: a chat about one droplet, in place.</li>
-        <li>Each workspace has its own AI role, like Trusted friend, Mentor, Business partner or Skeptic. A journal can talk like a friend and a side project like a partner.</li>
         <li>Harsh self-talk and worry loops are set aside, not thrown away.</li>
         <li>It remembers. A new thought can connect to one from weeks ago.</li>
       </ul>
@@ -331,6 +335,19 @@ img { height: auto; }
 <div class="container">
   <div class="split-inner">
     <div class="split-text">
+      <div class="split-eyebrow">You pick who answers</div>
+      <h3>Same thought. Different voices.</h3>
+      <p>Each workspace has its own AI role: Trusted friend, Coach, Skeptic, Business partner and more. A journal can talk like a friend and a side project like a partner.</p>
+    </div>
+    <div><video class="roles-video" data-inview muted loop playsinline preload="none" poster="breakthru-roles-poster.webp" width="1080" height="1080" aria-label="One thought answered by a Trusted friend, a Coach, a Skeptic and a Business partner"><source src="breakthru-roles.mp4" type="video/mp4"></video></div>
+  </div>
+</div>
+</section>
+
+<section class="split band-soft">
+<div class="container">
+  <div class="split-inner flip">
+    <div class="split-text">
       <div class="split-eyebrow">The Board</div>
       <h3>Everything you write, on one board</h3>
       <p>Every channel is a row: Work, Health, Money, Relationships, or whatever you name them. Each bar carries a mosaic of the days you wrote about it, so you can see where your attention has been going.</p>
@@ -344,9 +361,9 @@ img { height: auto; }
 </div>
 </section>
 
-<section class="split band-soft">
+<section class="split">
 <div class="container">
-  <div class="split-inner flip">
+  <div class="split-inner">
     <div class="split-text">
       <div class="split-eyebrow">To do</div>
       <h3>Thoughts in, to dos out</h3>
@@ -365,19 +382,30 @@ img { height: auto; }
 </div>
 </section>
 
+<section class="wide band-soft">
+<div class="container">
+  <div class="section-eyebrow">The Map</div>
+  <h2 class="section-h">See what you keep coming back to</h2>
+  <p class="section-sub">Three ways to see your own thinking: Words, Viewpoint and Landscape.</p>
+  <div class="video-frame">
+    <video controls playsinline preload="none" poster="breakthru-map-poster.webp" width="1920" height="1080" aria-label="The Map, 36 seconds: Viewpoint, Landscape, then Words"><source src="breakthru-map.mp4" type="video/mp4"></video>
+  </div>
+  <p class="map-note">Viewpoint and Landscape are Labs features, on by default for new accounts. If yours is older, turn them on in Settings, under Labs.</p>
+</div>
+</section>
+
 <section class="split">
 <div class="container">
   <div class="split-inner">
     <div class="split-text">
-      <div class="split-eyebrow">The Map</div>
-      <h3>See what you keep coming back to</h3>
-      <p>Words is a cloud of what you write about most. Bigger means it came up on more days, and the color is the part of your life it lives in. Press Play and watch it change week by week.</p>
-      <p>Tap a word to see every place you wrote it. Undercurrents shows the ones that run through everything but are rarely the main topic.</p>
-      <p>The Map has two more views, Viewpoint and Landscape. They are Labs features, on by default for new accounts. If yours is older, turn them on in Settings, under Labs.</p>
+      <div class="split-eyebrow">Words</div>
+      <h3>The words you write most</h3>
+      <p>A cloud of what you write about most. Bigger means it came up on more days, and the color is the channel it lives in.</p>
+      <p>Tap a word to see where you wrote it, or press Play to watch the cloud change over the weeks.</p>
     </div>
     <div><div class="shot-frame">
-      <div class="frame-bar"><span class="frame-dot r"></span><span class="frame-dot a"></span><span class="frame-dot g"></span><span class="frame-url">mybreakthru.app/map</span></div>
-      <img src="breakthru-words-desktop.webp" alt="The Map: a cloud of the words written most, each in the color of its channel" width="1800" height="1125" loading="lazy">
+      <div class="frame-bar"><span class="frame-dot r"></span><span class="frame-dot a"></span><span class="frame-dot g"></span><span class="frame-url">mybreakthru.app/map/words</span></div>
+      <img src="breakthru-words-desktop.webp" alt="Words: a cloud of the words written most, each in the color of its channel" width="1800" height="1125" loading="lazy">
     </div></div>
   </div>
 </div>
@@ -388,22 +416,35 @@ img { height: auto; }
   <div class="section-eyebrow">Viewpoint</div>
   <h2 class="section-h">Your thoughts make a picture</h2>
   <p class="section-sub">Your thoughts are dots that form a picture for each theme. Turn it, and the same dots become a calendar.</p>
-  <div><div class="shot-frame">
+  <div><div class="shot-frame viewpoint-shot">
       <div class="frame-bar"><span class="frame-dot r"></span><span class="frame-dot a"></span><span class="frame-dot g"></span><span class="frame-url">mybreakthru.app/map/viewpoint</span></div>
-      <img src="breakthru-viewpoint.gif" alt="Viewpoint: dots line up as a ladder, a house, a cup and more; the house opens to show its thoughts, then turns into a calendar" width="800" height="442" loading="lazy">
+      <picture><source media="(max-width: 680px)" srcset="breakthru-viewpoint-phone.webp" width="1300" height="1624"><img src="breakthru-viewpoint-desktop.webp" alt="Viewpoint twice: seven thoughts drawn as an hourglass, then the same seven laid out as a calendar" width="2880" height="900" loading="lazy"></picture>
     </div></div>
 </div>
 </section>
 
-<section class="wide">
+<section class="split">
 <div class="container">
-  <div class="section-eyebrow">Landscape</div>
-  <h2 class="section-h">Your themes, as hills</h2>
-  <p class="section-sub">Each hill is something you keep writing about. The more you write, the taller it gets. Stone bridges join related themes, and picking a month lights up what you wrote then.</p>
-  <div><div class="shot-frame">
+  <div class="split-inner">
+    <div class="split-text">
+      <div class="split-eyebrow">Landscape</div>
+      <h3>Your themes, as hills</h3>
+      <p>The more you write about something, the taller its hill gets.</p>
+      <p>Stone bridges join related themes, and picking a month lights up what you wrote then.</p>
+    </div>
+    <div><div class="shot-frame">
       <div class="frame-bar"><span class="frame-dot r"></span><span class="frame-dot a"></span><span class="frame-dot g"></span><span class="frame-url">mybreakthru.app/map/landscape</span></div>
-      <img src="breakthru-landscape.gif" alt="Landscape: a topographic map draws itself in, then a hill opens to show its top thoughts and lights up the tier for November" width="800" height="442" loading="lazy">
+      <img src="breakthru-landscape-desktop.webp" alt="Landscape: six themes as hills of different heights, each with a flag" width="1800" height="1125" loading="lazy">
     </div></div>
+  </div>
+</div>
+</section>
+
+<section class="wide band-soft">
+<div class="container">
+  <a class="map-card" href="https://www.mybreakthru.app">
+    <picture><source media="(max-width: 680px)" srcset="breakthru-map-card-square.webp" width="1200" height="1200"><img src="breakthru-map-card-wide.webp" alt="Patterns you can't see from the inside. Try the Map at mybreakthru.app" width="2000" height="1050" loading="lazy"></picture>
+  </a>
 </div>
 </section>
 
@@ -462,16 +503,16 @@ img { height: auto; }
   <div class="gallery-grid" data-anim="tilt">
     <div class="span"><div><div class="shot-frame">
       <div class="frame-bar"><span class="frame-dot r"></span><span class="frame-dot a"></span><span class="frame-dot g"></span><span class="frame-url">mybreakthru.app</span></div>
-      <img src="breakthru-home-desktop.webp" alt="The home screen: Good morning, Jamie, and three doors: Drop your thoughts, See the big picture, Do something" width="1800" height="1125" loading="lazy">
-    </div><p class="shot-cap">Home: three doors, one for each kind of session</p></div></div>
+      <img src="breakthru-home-desktop.webp" alt="The home screen: Good evening, Sam, and three cards: Drop your thoughts, See the big picture with a cloud of your own words, and Do something" width="1800" height="1125" loading="lazy">
+    </div><p class="shot-cap">Home: three doors, one with a cloud of your own words</p></div></div>
     <div><div class="shot-frame">
       <div class="frame-bar"><span class="frame-dot r"></span><span class="frame-dot a"></span><span class="frame-dot g"></span><span class="frame-url">mybreakthru.app</span></div>
       <img src="breakthru-drawer-desktop.webp" alt="A droplet opened in a drawer beside the Board, led by What it means" width="1800" height="1125" loading="lazy">
     </div><p class="shot-cap">A droplet, opened beside the Board</p></div>
     <div><div class="shot-frame">
-      <div class="frame-bar"><span class="frame-dot r"></span><span class="frame-dot a"></span><span class="frame-dot g"></span><span class="frame-url">mybreakthru.app/map/landscape</span></div>
-      <img src="breakthru-landscape-desktop-dark.webp" alt="The Map on Landscape in dark mode: six themes as hills, joined by stone bridges" width="1800" height="1125" loading="lazy">
-    </div><p class="shot-cap">Landscape, in dark mode</p></div>
+      <div class="frame-bar"><span class="frame-dot r"></span><span class="frame-dot a"></span><span class="frame-dot g"></span><span class="frame-url">mybreakthru.app/map</span></div>
+      <img src="breakthru-map-how-desktop.webp" alt="How it works, inside the Map: a picture and a sentence for each view" width="1760" height="1100" loading="lazy">
+    </div><p class="shot-cap">How it works, one tap away on the Map</p></div>
   </div>
 </div>
 </section>
@@ -544,5 +585,16 @@ img { height: auto; }
 </div>
 </footer>
 
+<script>
+// The silent roles video plays while it is on screen. With reduced motion it
+// stays on its poster and gets controls instead.
+(function () {
+  var v = document.querySelector('[data-inview]');
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) { v.controls = true; return; }
+  new IntersectionObserver(function (e) {
+    if (e[e.length - 1].isIntersecting) { var p = v.play(); if (p) p.catch(function () { v.controls = true; }); } else v.pause();
+  }, { threshold: 0.35 }).observe(v);
+})();
+</script>
 </body>
 </html>
