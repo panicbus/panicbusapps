@@ -1,4 +1,4 @@
-// Shared by the app pages (Breakthru, Catch Up, TallyUp, Spend, Fridge).
+// Shared by the app pages (Breakthru, Catch Up, TallyUp, Spend, Fridge, Didwell).
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var phone = window.matchMedia('(max-width: 680px)');
