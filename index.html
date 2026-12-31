@@ -20,7 +20,7 @@
 <link rel="alternate icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Lato:wght@700&family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Playfair+Display:ital,wght@1,600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Lato:wght@700&family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&family=Playfair+Display:ital,wght@1,600&family=Space+Grotesk:wght@700&family=Quicksand:wght@700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #161618;
@@ -225,6 +225,11 @@
   .app--fridge .app-name { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 600; font-size: 46px; }
   .app--fridge .pill-price { background: rgba(222,106,46,0.16); color: #F2935C; }
   .app--fridge .cta { background: #B5521D; }
+
+  .app--didwell .app-icon { background: none; }
+  .app--didwell .app-icon img { width: 56px; height: 56px; border-radius: 14px; }
+  .app--didwell .app-name { font-family: 'Quicksand', sans-serif; font-weight: 700; letter-spacing: -0.01em; }
+  .app--didwell .cta { background: #FFB12B; color: #17141C; }
 
   /* How I build */
   .approach { padding: 112px 0 40px; display: flex; flex-direction: column; gap: 40px; }
@@ -459,7 +464,7 @@
     .app-title { gap: 12px; }
     .app-icon { flex-basis: 44px; width: 44px; height: 44px; border-radius: 12px; }
     .app-icon img { max-width: 32px; max-height: 32px; }
-    .app--breakthru .app-icon img { width: 44px; height: 44px; max-width: none; max-height: none; }
+    .app--breakthru .app-icon img, .app--didwell .app-icon img { width: 44px; height: 44px; max-width: none; max-height: none; }
     .app-name, .app--tallyup .app-name, .app--fridge .app-name { font-size: 30px; }
     .app-tagline { font-size: 18px; }
     .app-desc { font-size: 15px; line-height: 1.5; }
@@ -577,6 +582,21 @@
       <a class="app-shot" href="breakthru/" tabindex="-1" aria-hidden="true"><img src="assets/breakthru-card.png" alt="" loading="lazy" style="aspect-ratio: 2000 / 1275"></a>
     </article>
 
+    <article class="app app--didwell">
+      <div class="app-info">
+        <div class="app-title">
+          <span class="app-icon"><img src="didwell/didwell-icon.png" alt="" width="56" height="56"></span>
+          <h3 class="app-name">Didwell</h3>
+        </div>
+        <p class="app-tagline">You did more than you think.</p>
+        <p class="app-desc">Type what you did and press Enter. Didwell sorts it, lights up your day and shows you where your time went. Everything stays on your Mac.</p>
+        <div class="pills"><span class="pill-tag">macOS app</span></div>
+        <p class="app-stack">Electron · React · TypeScript · SQLite</p>
+        <a class="cta" href="didwell/">View Didwell <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
+      <a class="app-shot" href="didwell/" tabindex="-1" aria-hidden="true"><img src="didwell/didwell-1-good-day.webp" alt="" loading="lazy" style="aspect-ratio: 2480 / 1580"></a>
+    </article>
+
     <article class="app app--catchup">
       <div class="app-info">
         <div class="app-title">
@@ -648,7 +668,7 @@
     <section class="approach" id="approach">
       <h2>How I build</h2>
       <div class="principles">
-        <div class="principle"><span class="num">01</span><h3>Shipped and supported</h3><p>Every app here is live and fully maintained.</p></div>
+        <div class="principle"><span class="num">01</span><h3>Shipped and supported</h3><p>Every app here is finished and fully maintained.</p></div>
         <div class="principle"><span class="num">02</span><h3>Built-in privacy</h3><p>Systems rooted in data minimalism. Nothing is sold, everything yours stays yours.</p></div>
         <div class="principle"><span class="num">03</span><h3>Eye for design</h3><p>Spacing, type and motion get the same care as the code underneath.</p></div>
       </div>
