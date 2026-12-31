@@ -93,6 +93,9 @@ nav .inner { display: flex; justify-content: space-between; align-items: center;
 .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .shots figcaption { margin-top: 12px; font-size: 15px; color: var(--text-muted); text-align: center; }
 
+.narrow-shots { display: grid; grid-template-columns: repeat(3, 280px); justify-content: center; gap: 32px; }
+.narrow-shots .split-img { border-radius: 16px; }
+
 .setup-steps { max-width: 640px; margin: 0 auto; }
 .setup-steps p { font-size: 17px; color: var(--text-muted); line-height: 1.65; margin-bottom: 16px; }
 .setup-steps a { color: var(--accent-text); }
@@ -115,6 +118,9 @@ footer { padding: 40px 0; border-top: 0.5px solid var(--border); text-align: cen
 @media (max-width: 768px) {
   .hero h1 { font-size: 36px; }
   .feat-grid, .shots { grid-template-columns: 1fr; }
+  /* Swipe through the narrow screens, edge to edge. */
+  .narrow-shots { justify-content: start; grid-template-columns: repeat(3, 250px); gap: 16px; margin: 0 -32px; padding: 0 32px 40px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 32px; }
+  .narrow-shots img { scroll-snap-align: start; }
   .split-inner, .split-inner.flip { grid-template-columns: 1fr; direction: ltr; }
 }
 
@@ -210,7 +216,7 @@ footer { padding: 40px 0; border-top: 0.5px solid var(--border); text-align: cen
       <h2>A window that fills with light</h2>
       <p>Each thing you finish lights a pane of a stained glass window. Five makes a good day, and the whole window glows.</p>
     </div>
-    <img src="didwell-2-logging.webp" alt="Three things done, three panes lit, and a fourth entry being typed" width="2480" height="1580" class="split-img" loading="lazy">
+    <img src="didwell-2-logging.webp" alt="Three things done and three panes of the window lit" width="2480" height="1580" class="split-img" loading="lazy">
   </div>
 </div>
 </section>
@@ -238,14 +244,26 @@ footer { padding: 40px 0; border-top: 0.5px solid var(--border); text-align: cen
 </div>
 </section>
 
-<section class="privacy band-soft">
+<section class="split band-soft">
+<div class="container">
+  <h2 class="section-h">Fits a narrow window</h2>
+  <p class="section-sub">Make the window as slim as a phone and keep it beside your work. Everything is still there.</p>
+  <div class="narrow-shots" tabindex="0" role="group" aria-label="Didwell in a narrow window">
+    <img src="didwell-narrow-today.webp" alt="The Today screen in a narrow window, with the stained glass window above the day&#39;s list" width="780" height="1688" class="split-img" loading="lazy">
+    <img src="didwell-narrow-look-back.webp" alt="Look back in a narrow window, with the last 30 days as small windows" width="780" height="1688" class="split-img" loading="lazy">
+    <img src="didwell-narrow-find.webp" alt="Find in a narrow window, with the categories above the results" width="780" height="1688" class="split-img" loading="lazy">
+  </div>
+</div>
+</section>
+
+<section class="privacy">
 <div class="container">
   <h2>Your log stays on your Mac</h2>
   <p>It gets a backup every day. No account, no cloud, no tracking.</p>
 </div>
 </section>
 
-<section class="split" id="setup">
+<section class="split band-soft" id="setup">
 <div class="container">
   <h2 class="section-h">Set it up</h2>
   <p class="section-sub">Didwell runs from its code. You need a Mac, Git and Node 22.18 or newer.</p>
@@ -264,7 +282,7 @@ npm run dev</code></pre>
 </div>
 </section>
 
-<section class="cta-section band-soft">
+<section class="cta-section">
 <div class="container">
   <h2>See what you did today.</h2>
   <a href="https://github.com/panicbus/Didwell" class="cta-btn" target="_blank" rel="noopener">View the code on GitHub <span class="cta-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
