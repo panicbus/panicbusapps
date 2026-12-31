@@ -248,16 +248,18 @@ footer { padding: 40px 0; border-top: 0.5px solid var(--border); text-align: cen
 <section class="split" id="setup">
 <div class="container">
   <h2 class="section-h">Set it up</h2>
-  <p class="section-sub">Didwell runs from its code. You need a Mac and Node 22.18 or newer.</p>
+  <p class="section-sub">Didwell runs from its code. You need a Mac, Git and Node 22.18 or newer.</p>
   <div class="setup-steps">
     <pre aria-label="Commands to run Didwell"><code>git clone https://github.com/panicbus/Didwell.git
 cd Didwell
 npm install
 npm run dev</code></pre>
-    <p>Then click the Didwell icon in your menu bar.</p>
-    <p>Sorting needs <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, a separate free app, and its nomic-embed-text model. Without it, logging works and entries stay unsorted.</p>
+    <p>The window opens, and a small arch appears in your menu bar.</p>
+    <p>Sorting needs <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, a free app that runs AI models on your own computer. Install it, open it, then get the model. Without it, logging works and entries stay unsorted.</p>
     <pre aria-label="Command to get the sorting model"><code>ollama pull nomic-embed-text</code></pre>
-    <p>The categories and the three daily buttons are set in the code, so change them there to make them yours.</p>
+    <p>To keep Didwell in your Applications folder, build it on the Mac you'll use it on. This makes a disk image in the dist folder, for Macs with Apple silicon.</p>
+    <pre aria-label="Command to build the app"><code>npm run dist</code></pre>
+    <p>The categories and the three daily buttons are set in the code, so change them there to make them yours. The <a href="https://github.com/panicbus/Didwell#readme" target="_blank" rel="noopener">guide on GitHub</a> shows where.</p>
   </div>
 </div>
 </section>
