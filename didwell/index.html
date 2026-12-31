@@ -93,8 +93,8 @@ nav .inner { display: flex; justify-content: space-between; align-items: center;
 .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .shots figcaption { margin-top: 12px; font-size: 15px; color: var(--text-muted); text-align: center; }
 
-.narrow-shots { display: grid; grid-template-columns: repeat(3, 280px); justify-content: center; gap: 32px; }
-.narrow-shots .split-img { border-radius: 16px; }
+.phone-shots { display: grid; grid-template-columns: repeat(3, 280px); justify-content: center; gap: 32px; }
+.phone-shots img { width: 100%; height: auto; display: block; filter: drop-shadow(0 12px 24px rgba(29,26,33,0.14)); }
 
 .setup-steps { max-width: 640px; margin: 0 auto; }
 .setup-steps p { font-size: 17px; color: var(--text-muted); line-height: 1.65; margin-bottom: 16px; }
@@ -118,9 +118,9 @@ footer { padding: 40px 0; border-top: 0.5px solid var(--border); text-align: cen
 @media (max-width: 768px) {
   .hero h1 { font-size: 36px; }
   .feat-grid, .shots { grid-template-columns: 1fr; }
-  /* Swipe through the narrow screens, edge to edge. */
-  .narrow-shots { justify-content: start; grid-template-columns: repeat(3, 250px); gap: 16px; margin: 0 -32px; padding: 0 32px 40px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 32px; }
-  .narrow-shots img { scroll-snap-align: start; }
+  /* Swipe through the phone-size screens, edge to edge. */
+  .phone-shots { justify-content: start; grid-template-columns: repeat(3, 250px); gap: 16px; margin: 0 -32px; padding: 0 32px 40px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 32px; }
+  .phone-shots img { scroll-snap-align: start; }
   .split-inner, .split-inner.flip { grid-template-columns: 1fr; direction: ltr; }
 }
 
@@ -246,12 +246,12 @@ footer { padding: 40px 0; border-top: 0.5px solid var(--border); text-align: cen
 
 <section class="split band-soft">
 <div class="container">
-  <h2 class="section-h">Fits a narrow window</h2>
-  <p class="section-sub">Make the window as slim as a phone and keep it beside your work. Everything is still there.</p>
-  <div class="narrow-shots" tabindex="0" role="group" aria-label="Didwell in a narrow window">
-    <img src="didwell-narrow-today.webp" alt="The Today screen in a narrow window, with the stained glass window above the day&#39;s list" width="780" height="1688" class="split-img" loading="lazy">
-    <img src="didwell-narrow-look-back.webp" alt="Look back in a narrow window, with the last 30 days as small windows" width="780" height="1688" class="split-img" loading="lazy">
-    <img src="didwell-narrow-find.webp" alt="Find in a narrow window, with the categories above the results" width="780" height="1688" class="split-img" loading="lazy">
+  <h2 class="section-h">Didwell at phone size</h2>
+  <p class="section-sub">The same window of light, your list, and a box to log the next thing.</p>
+  <div class="phone-shots" tabindex="0" role="group" aria-label="Didwell at phone size">
+    <img src="didwell-phone-logging.webp" alt="The Today screen at phone size, with three things done and three panes lit" width="390" height="844" loading="lazy">
+    <img src="didwell-phone-good-day.webp" alt="A good day at phone size, with five things done and every pane lit" width="390" height="844" loading="lazy">
+    <img src="didwell-phone-category.webp" alt="Editing an entry at phone size, with a button for each category" width="390" height="844" loading="lazy">
   </div>
 </div>
 </section>
@@ -277,7 +277,7 @@ npm run dev</code></pre>
     <pre aria-label="Command to get the sorting model"><code>ollama pull nomic-embed-text</code></pre>
     <p>To keep Didwell in your Applications folder, build it on the Mac you'll use it on. This makes a disk image in the dist folder, for Macs with Apple silicon.</p>
     <pre aria-label="Command to build the app"><code>npm run dist</code></pre>
-    <p>The categories and the three daily buttons are set in the code, so change them there to make them yours. The <a href="https://github.com/panicbus/Didwell#readme" target="_blank" rel="noopener">guide on GitHub</a> shows where.</p>
+    <p>The first time, Didwell asks which categories to sort your days into and which things you do often. Those become one-click shortcut buttons. The <a href="https://github.com/panicbus/Didwell#readme" target="_blank" rel="noopener">guide on GitHub</a> has the rest.</p>
   </div>
 </div>
 </section>
