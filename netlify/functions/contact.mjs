@@ -9,18 +9,21 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export default async (req) => {
   if (req.method !== 'POST') return new Response('Method not allowed', { status: 405 });
 
-  let body;
-  try {
-    body = await req.json();
-  } catch {
-    return new Response('Bad request', { status: 400 });
+  // Another site's page can't send JSON here without the browser asking first,
+  // so this stops strangers' pages from posting through their visitors.
+  if (!/^application\/json\b/i.test(req.headers.get('content-type') ?? '')) {
+    return new Response('Expected JSON', { status: 415 });
   }
+
+  const body = await req.json().catch(() => null);
+  if (!body || typeof body !== 'object') return new Response('Bad request', { status: 400 });
   const name = String(body.name ?? '').trim();
   const email = String(body.email ?? '').trim();
   const message = String(body.message ?? '').trim();
 
-  // Bots fill the hidden field; pretend it worked.
-  if (body.company) return new Response(null, { status: 204 });
+  // Bots fill the hidden field; pretend it worked. Its name must not look like
+  // anything a browser autofills, or real messages would be dropped.
+  if (body.leave_empty) return new Response(null, { status: 204 });
 
   if (!name || !EMAIL.test(email) || !message) return new Response('Missing fields', { status: 400 });
   if (name.length > MAX.name || email.length > MAX.email || message.length > MAX.message) {
@@ -50,4 +53,9 @@ export default async (req) => {
   return new Response(null, { status: 204 });
 };
 
-export const config = { path: '/api/contact' };
+// Five messages a minute per visitor; Netlify answers 429 past that, before
+// this code runs.
+export const config = {
+  path: '/api/contact',
+  rateLimit: { windowLimit: 5, windowSize: 60, aggregateBy: ['ip', 'domain'] },
+};

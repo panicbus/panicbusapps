@@ -22,3 +22,10 @@
   host = "us.i.posthog.com"
   status = 200
   force = true
+
+# Stop other sites from framing these pages, and browsers from guessing file types.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
