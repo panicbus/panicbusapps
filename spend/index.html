@@ -46,6 +46,7 @@ nav .inner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: ce
 .hero { padding: 60px 0 40px; text-align: center; }
 .hero-badge { display: inline-block; padding: 6px 16px; border-radius: 20px; background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 500; margin-bottom: 24px; }
 .hero h1 { font-family: 'Titillium Web', sans-serif; font-size: 60px; font-weight: 400; line-height: 1.1; margin-bottom: 20px; letter-spacing: -1.5px; max-width: 700px; margin-left: auto; margin-right: auto; }
+.hero h1 .phone-break { display: none; }
 .hero-sub { font-size: 19px; color: var(--text-muted); max-width: 500px; margin: 0 auto 36px; line-height: 1.6; }
 .hero-cta { display: inline-flex; align-items: center; justify-content: center; padding: 15px 44px; border-radius: 12px; background: var(--accent); color: #fff; text-decoration: none; font-size: 17px; font-weight: 500; }
 .hero-meta { font-size: 13px; color: var(--text-dim); margin-top: 14px; }
@@ -112,6 +113,7 @@ footer { padding: 40px 0; border-top: 1px solid var(--border); text-align: cente
 
 @media (max-width: 768px) {
   .hero h1 { font-size: 38px; }
+  .hero h1 .phone-break { display: inline; }
   .feat-grid { grid-template-columns: 1fr; }
   .split-inner, .split-inner.flip { grid-template-columns: 1fr; direction: ltr; }
   .setup-grid { grid-template-columns: 1fr; }
@@ -145,7 +147,7 @@ footer { padding: 40px 0; border-top: 1px solid var(--border); text-align: cente
 <section class="hero">
 <div class="container">
   <div class="hero-badge">Local-first Mac app, one-time purchase</div>
-  <h1>Your budget. Your Mac.<br>Your data.</h1>
+  <h1>Your budget. <br class="phone-break">Your Mac.<br>Your data.</h1>
   <p class="hero-sub">A personal budget tracker with no cloud, no ads, no subscription and no delay. Everything stays on your machine, always.</p>
   <a href="https://panicbus-apps.lemonsqueezy.com/checkout/buy/11c31520-b380-48aa-bf31-3a7c408b8803" class="hero-cta">Get Spend. for Mac &middot; $19 <span class="cta-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
   <p class="hero-meta"><strong>One-time purchase</strong> &middot; No subscription &middot; Free updates &middot; 30-day guarantee</p>
