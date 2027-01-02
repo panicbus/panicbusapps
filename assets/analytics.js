@@ -8,10 +8,10 @@
   // Our own path, proxied to PostHog's US servers by netlify.toml.
   var POSTHOG_HOST = '/pbr';
 
-  // Stay silent until a real token is set, and never count local previews.
+  // Stay silent until a real token is set, and count only the live site, never local
+  // copies or Netlify deploy previews.
   if (POSTHOG_TOKEN.indexOf('REPLACE') !== -1) return;
-  var host = location.hostname;
-  if (location.protocol === 'file:' || host === 'localhost' || host === '127.0.0.1' || host === '') return;
+  if (!/^(www\.)?panicbusapps\.com$/.test(location.hostname)) return;
 
   // Forget any PostHog toolbar a past visit opened (it saves itself in local
   // storage and reappears as an "Authenticate" bar on every page otherwise).
